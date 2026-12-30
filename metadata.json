@@ -1,0 +1,8 @@
+{
+  "name": "직육면체 연구실",
+  "description": "미래엔 초등 수학 5학년 2학기 5단원 '직육면체' 정육면체 알아보기 및 쌓기나무로 정육면체 쌓기 연습 3D 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
